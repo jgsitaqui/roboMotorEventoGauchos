@@ -1,0 +1,15 @@
+# Ambiente virtual do Python
+.venv/
+venv/
+
+# Resultados e dados locais do robô
+resultados_pesquisa.json
+eventos.json
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais de editores
+.vscode/
+.idea/
